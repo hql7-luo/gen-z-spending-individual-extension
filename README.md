@@ -15,7 +15,7 @@ One-page summaries: [English PDF](outputs/summary_en.pdf) | [中文 PDF](outputs
 ## Course project and individual extension
 
 - **Course group project:** UW IS 445 (SQL), March-June 2025. The group studied Gen Z financial and shopping patterns and presented marketing recommendations. My role was data analysis and visualization with SQL, Excel and Python.
-- **Individual extension (October 2026):** the original files and code were lost, so I rebuilt the analysis on my own: source checks, SQLite tables and queries, independent Python verification, the distribution check, the income breakdown, the age comparisons, figures and the bilingual summaries.
+- **Individual extension (October 2026):** the original files and code were lost, so I rebuilt the analysis after the course: source checks, SQLite tables and queries, independent Python verification, the distribution check, the income breakdown, the age comparisons, figures and the bilingual summaries.
 
 The original presentation, my teammates' names and their code are not included.
 
@@ -155,3 +155,5 @@ outputs/        Figures, aggregate result tables and bilingual summaries
 - [CC0 terms for the financial source](https://creativecommons.org/publicdomain/zero/1.0/)
 
 The financial source's CC0 designation covers that dataset only. It does not license the shopping dataset or this repository's code and writing.
+
+Built on a UW IS 445 (SQL) team project (Mar–Jun 2025), where I handled data analysis and visualization. The original files were lost, so I rebuilt and re-checked the analysis after the course, with help from AI coding tools.
