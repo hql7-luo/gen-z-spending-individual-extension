@@ -33,4 +33,4 @@ UW IS 445 课程小组项目（2025）的个人扩展
 - [Financial dataset](https://www.kaggle.com/datasets/manandkumar/gen-z-money-spending-dataset)
 - [Synthetic shopping dataset](https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset)
 
-课程背景：UW IS 445 小组项目，2025 年 3-6 月。我负责用 SQL、Excel 和 Python 做数据分析与可视化。原始课程文件遗失后，我在 2026 年 10 月独立重建了这个扩展项目。
+课程背景：UW IS 445 小组项目，2025 年 3-6 月。我负责用 SQL、R、Excel 和 Python 做数据分析与可视化。原始课程文件遗失后，我在 2026 年 10 月以课后个人扩展的形式重建了分析。

@@ -33,4 +33,4 @@ Sources: Financial v1 (2025-01-31, CC0)  |  Shopping v2 (synthetic)
 - [Financial dataset](https://www.kaggle.com/datasets/manandkumar/gen-z-money-spending-dataset)
 - [Synthetic shopping dataset](https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset)
 
-Course context: UW IS 445 group project, March-June 2025. My role: data analysis and visualization with SQL, Excel and Python. I rebuilt this extension on my own in October 2026, after the original course files were lost.
+Course context: UW IS 445 group project, March-June 2025. My role: data analysis and visualization with SQL, R, Excel and Python. After the original course files were lost, I rebuilt the analysis as an individual extension in October 2026.

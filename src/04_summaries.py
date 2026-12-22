@@ -90,8 +90,8 @@ def summary_text(language, data):
             "sources": "Sources: Financial v1 (2025-01-31, CC0)  |  Shopping v2 (synthetic)",
             "links": ("Financial dataset", "Synthetic shopping dataset"),
             "credit": ("Course context: UW IS 445 group project, March-June 2025. My role: data analysis and "
-                       "visualization with SQL, Excel and Python. I rebuilt this extension on my own in "
-                       "October 2026, after the original course files were lost."),
+                       "visualization with SQL, R, Excel and Python. After the original course files were lost, I "
+                       "rebuilt the analysis as an individual extension in October 2026."),
         }
     return {
         "kicker": "INDIVIDUAL EXTENSION  /  UW IS 445",
@@ -122,8 +122,8 @@ def summary_text(language, data):
         "limits": "说明：两份数据相互独立，未做合并；金额单位为美元，未注明周期；结论只描述这两份数据，不代表真实的 Gen Z 消费者。",
         "sources": "来源：财务数据 v1（2025-01-31，CC0）| 购物数据 v2（合成数据）",
         "links": ("Financial dataset", "Synthetic shopping dataset"),
-        "credit": ("课程背景：UW IS 445 小组项目，2025 年 3-6 月。我负责用 SQL、Excel 和 Python 做数据分析与可视化。"
-                   "原始课程文件遗失后，我在 2026 年 10 月独立重建了这个扩展项目。"),
+        "credit": ("课程背景：UW IS 445 小组项目，2025 年 3-6 月。我负责用 SQL、R、Excel 和 Python 做数据分析与可视化。"
+                   "原始课程文件遗失后，我在 2026 年 10 月以课后个人扩展的形式重建了分析。"),
     }
 
 
