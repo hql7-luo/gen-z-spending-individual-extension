@@ -14,7 +14,7 @@ One-page summaries: [English PDF](outputs/summary_en.pdf) | [中文 PDF](outputs
 
 ## Course project and individual extension
 
-- **Course group project:** UW IS 445 (SQL), March-June 2025. The group studied Gen Z financial and shopping patterns and presented marketing recommendations. My role was data analysis and visualization with SQL, Excel and Python.
+- **Course group project:** UW IS 445 (SQL), March-June 2025. The group studied Gen Z financial and shopping patterns and presented marketing recommendations. My role was data analysis and visualization with SQL, R, Excel and Python.
 - **Individual extension (October 2026):** the original files and code were lost, so I rebuilt the analysis after the course: source checks, SQLite tables and queries, independent Python verification, the distribution check, the income breakdown, the age comparisons, figures and the bilingual summaries.
 
 The original presentation, my teammates' names and their code are not included.
